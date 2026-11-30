@@ -112,7 +112,7 @@ details[open] summary {
   font-weight: 600;
 }
 
-/* Individual Recipe Page
+/* Individual Recipe Page */
 .back-btn {
   display: inline-block;
   margin-bottom: 20px;
@@ -123,26 +123,6 @@ details[open] summary {
   padding: 8px 14px;
   background: #eff6ff;
   border-radius: 8px;
-}
-*/
-
-
-.back-btn {
-  position: sticky;
-  top: 12px;
-  z-index: 10;
-  display: inline-block;
-  margin-bottom: 20px;
-  text-decoration: none;
-  color: #2563eb;
-  font-weight: 600;
-  font-size: 1.1rem;
-  padding: 8px 14px;
-  background: rgba(239, 246, 255, 0.95);
-  border: 1px solid #bfdbfe;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  backdrop-filter: blur(6px);
 }
 
 .recipe-detail {
